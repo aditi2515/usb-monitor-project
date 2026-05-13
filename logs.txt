@@ -1,0 +1,18 @@
+2026-05-13 16:22:58 INFO Starting USB security monitor and audit service.
+2026-05-13 16:23:09 INFO Stopping USB monitor service.
+2026-05-13 16:23:09 INFO Saved USB audit report: usb_audit_report.txt
+2026-05-13 16:23:09 INFO USB audit report generated.
+2026-05-13 16:57:35 INFO Starting USB security monitor and audit service.
+2026-05-13 16:57:53 INFO Stopping USB monitor service.
+2026-05-13 16:57:53 INFO Saved USB audit report: usb_audit_report.txt
+2026-05-13 16:57:53 INFO USB audit report generated.
+2026-05-13 19:58:48 INFO Starting USB security monitor and audit service.
+2026-05-13 19:59:07 INFO Stopping USB monitor service.
+2026-05-13 19:59:07 INFO Saved USB audit report: usb_audit_report.txt
+2026-05-13 19:59:07 INFO USB audit report generated.
+2026-05-13 19:59:16 INFO Starting USB security monitor and audit service.
+2026-05-13 19:59:51 INFO Stopping USB monitor service.
+2026-05-13 19:59:51 INFO Saved USB audit report: usb_audit_report.txt
+2026-05-13 19:59:51 INFO USB audit report generated.
+2026-05-13 20:04:22 INFO Starting USB security monitor and audit service.
+2026-05-13 20:11:14 INFO Starting USB security monitor and audit service.
